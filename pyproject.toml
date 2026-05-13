@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "greenlight"
+version = "0.1.0"
+description = "Detects green traffic lights and plays a chime"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mac = [
+    "opencv-python>=4.8",
+    "ultralytics>=8.0",
+    "pygame>=2.5",
+    "numpy>=1.24",
+]
+rpi = [
+    "picamera2",
+    "ultralytics>=8.0",
+    "numpy>=1.24",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov",
+]
+
+[project.scripts]
+greenlight = "greenlight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+cache_dir = "/tmp/.pytest_cache"

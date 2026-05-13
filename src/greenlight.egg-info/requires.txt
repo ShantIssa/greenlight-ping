@@ -1,0 +1,15 @@
+
+[dev]
+pytest>=7.0
+pytest-cov
+
+[mac]
+opencv-python>=4.8
+ultralytics>=8.0
+pygame>=2.5
+numpy>=1.24
+
+[rpi]
+picamera2
+ultralytics>=8.0
+numpy>=1.24

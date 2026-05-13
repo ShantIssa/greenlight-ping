@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: greenlight
+Version: 0.1.0
+Summary: Detects green traffic lights and plays a chime
+Requires-Python: >=3.10
+Provides-Extra: mac
+Requires-Dist: opencv-python>=4.8; extra == "mac"
+Requires-Dist: ultralytics>=8.0; extra == "mac"
+Requires-Dist: pygame>=2.5; extra == "mac"
+Requires-Dist: numpy>=1.24; extra == "mac"
+Provides-Extra: rpi
+Requires-Dist: picamera2; extra == "rpi"
+Requires-Dist: ultralytics>=8.0; extra == "rpi"
+Requires-Dist: numpy>=1.24; extra == "rpi"
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: pytest-cov; extra == "dev"
